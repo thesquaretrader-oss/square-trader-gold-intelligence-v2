@@ -22,10 +22,9 @@ concurrency:
   group: gold-intelligence
   cancel-in-progress: false
 
-jobs:
-  run:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
+defaults:
+      run:
+        working-directory: square-trader-gold-intelligence
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
